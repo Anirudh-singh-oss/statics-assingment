@@ -1,0 +1,2 @@
+# statics-assingment
+statics assingment
